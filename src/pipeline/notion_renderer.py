@@ -1,9 +1,4 @@
-"""Render a ContentBundle as Notion blocks.
-
-Optional: only used when the user opts to push to Notion. Importing
-notion_client is deferred so users without it can still use the
-pipeline + markdown output.
-"""
+"""Render a ContentBundle into Notion API blocks. Optional dependency."""
 from typing import Any
 
 from .bundle import ContentBundle

@@ -1,16 +1,16 @@
-[Episode 14 — Get Sh!t Done podcast, recorded April 2026]
+[Episode 14 -- Get Sh!t Done podcast, recorded April 2026]
 
 So this week I want to talk about something that's been bugging me for the
 last six months: the gap between what AI assistants are good at and what
 people think they're good at.
 
 I've been running my podcast workflow with Claude for the post-production
-stuff — taking the transcript, generating social posts, summaries, all that.
+stuff -- taking the transcript, generating social posts, summaries, all that.
 And the thing I noticed is: when I just dump the raw transcript and ask for
 "social posts", the output is... fine. Generic. Could've been any podcast.
 
-When I started building actual prompt files — one per platform, each with
-specific constraints, voice, examples — the output got dramatically better.
+When I started building actual prompt files -- one per platform, each with
+specific constraints, voice, examples -- the output got dramatically better.
 Like, "I would actually post this" better.
 
 The lesson I keep relearning is that AI doesn't replace the work of
@@ -23,12 +23,12 @@ useful. When we dug into it, she'd been pasting "write a sales email about
 our product" with no constraints, no voice samples, no examples of bad
 emails to avoid.
 
-We sat down for an hour, wrote out what made an email "her brand" — the
+We sat down for an hour, wrote out what made an email "her brand" -- the
 phrases she'd never use, the structure she liked, three real examples of
 emails she was proud of. Suddenly Claude was useful. Two months of
 frustration solved by an hour of work she should've done first.
 
-So my action item for this week — and what I'd push you to do too — is
+So my action item for this week -- and what I'd push you to do too -- is
 to write down the rules for the thing you're trying to delegate. To AI,
 to a contractor, to anyone. The friction isn't usually capability. It's
 that you haven't been specific enough about what success looks like.

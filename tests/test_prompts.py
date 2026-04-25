@@ -38,7 +38,7 @@ def test_render_multiple_variables(store: PromptStore):
 
 
 def test_render_unsubstituted_variables_remain(store: PromptStore):
-    # If caller doesn't pass a var, the placeholder stays — surfaces bugs early
+    # If caller doesn't pass a var, the placeholder stays -- surfaces bugs early
     out = store.render("email", transcript="t")
     assert "{{episode_title}}" in out
 

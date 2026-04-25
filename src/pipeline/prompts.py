@@ -3,11 +3,7 @@ from typing import Iterable
 
 
 class PromptStore:
-    """Loads and renders prompt templates from disk.
-
-    Prompts are markdown files. Variables are `{{var_name}}` style — kept
-    deliberately simple so prompts stay readable when version-controlled.
-    """
+    """Loads markdown prompt templates with `{{var_name}}` substitution."""
 
     def __init__(self, prompts_dir: Path):
         self.dir = Path(prompts_dir)

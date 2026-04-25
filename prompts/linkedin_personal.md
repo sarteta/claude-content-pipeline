@@ -5,7 +5,7 @@ The post must feel like a person wrote it, not a template.
 
 Constraints:
 - 800-2200 characters (LinkedIn rewards medium-length on personal feed)
-- First sentence is a hook — a specific claim, observation, or question
+- First sentence is a hook -- a specific claim, observation, or question
 - No hashtags. No "thoughts?" at the end. No "Day X of building..."
 - One paragraph break in the middle for breath
 - End with one concrete takeaway the reader can act on this week

@@ -5,7 +5,7 @@ Constraints:
 - 250-600 characters total
 - First sentence is a one-line hook describing the episode topic
 - 2-4 bullet points of what's covered (use a single line per bullet,
-  no markdown — plain text bullets work everywhere)
+  no markdown -- plain text bullets work everywhere)
 - Optional final line: links to mentioned resources (one per line, no formatting)
 - No emoji. No timestamps (those go in show notes, not description).
 

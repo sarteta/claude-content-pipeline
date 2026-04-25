@@ -1,9 +1,6 @@
-"""Pipeline orchestrator. Calls Claude N times in parallel, one per asset
-type, collects results into a ContentBundle.
-
-The Anthropic client is injected — pass a real one in production, a fake
-in tests. The pipeline doesn't care, which keeps the test suite fast and
-deterministic.
+"""Pipeline orchestrator. Runs N parallel Claude calls, one per asset
+type, and packs the results into a ContentBundle. LLM client is
+injected so tests can pass in a fake.
 """
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime

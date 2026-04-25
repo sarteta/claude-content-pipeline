@@ -15,7 +15,7 @@ Voice: writerly, warm, not overly polished. Allow personal voice
 ("I think", "I'm not sure"). Reads like a thoughtful friend writing
 to readers who already trust them.
 
-Don't add a title — Substack notes don't have headlines. Don't include
+Don't add a title -- Substack notes don't have headlines. Don't include
 "Subscribe" prompts or CTAs.
 
 ---

@@ -9,9 +9,9 @@ Constraints:
 - 2-3 paragraphs of body
 - One quote/excerpt from the transcript, properly attributed if possible
   ("Said it best around the 14-minute mark:")
-- End with a CTA line: "Listen on [platform]" — leave platform names
+- End with a CTA line: "Listen on [platform]" -- leave platform names
   generic, don't pick one
-- No images, no buttons, no fancy formatting — plain prose
+- No images, no buttons, no fancy formatting -- plain prose
 
 Voice: direct, conversational. Reads like the author is writing to one
 person, not a list. Avoids breathlessness.
