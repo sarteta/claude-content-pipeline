@@ -2,6 +2,24 @@
 
 Take a transcript, get back content for LinkedIn, Substack, podcast description, WhatsApp, and email. Six outputs from one transcript, prompts kept as files so you can edit them without touching code.
 
+```mermaid
+flowchart LR
+    T[Transcript] --> P[Pipeline.run]
+    P --> C1[Claude: linkedin_personal]
+    P --> C2[Claude: linkedin_company]
+    P --> C3[Claude: substack]
+    P --> C4[Claude: podcast_description]
+    P --> C5[Claude: whatsapp]
+    P --> C6[Claude: email]
+    C1 --> B[ContentBundle]
+    C2 --> B
+    C3 --> B
+    C4 --> B
+    C5 --> B
+    C6 --> B
+    B --> MD[markdown / Notion]
+```
+
 ## Quick start
 
 ```
