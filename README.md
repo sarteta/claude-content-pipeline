@@ -1,5 +1,9 @@
 # claude-content-pipeline
 
+[![python](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org)
+[![claude](https://img.shields.io/badge/claude-anthropic--sdk-orange)](https://docs.anthropic.com)
+[![license](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
+
 Take a transcript, get back content for LinkedIn, Substack, podcast description, WhatsApp, and email. Six outputs from one transcript, prompts kept as files so you can edit them without touching code.
 
 ```mermaid
