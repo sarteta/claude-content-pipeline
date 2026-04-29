@@ -1,5 +1,6 @@
 # claude-content-pipeline
 
+[![docker](https://github.com/sarteta/claude-content-pipeline/actions/workflows/docker.yml/badge.svg)](https://github.com/sarteta/claude-content-pipeline/actions/workflows/docker.yml)
 [![python](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org)
 [![claude](https://img.shields.io/badge/claude-anthropic--sdk-orange)](https://docs.anthropic.com)
 [![license](https://img.shields.io/badge/license-MIT-green)](./LICENSE)

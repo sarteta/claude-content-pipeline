@@ -1,0 +1,18 @@
+name: docker
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build -t claude-content-pipeline:ci .
+      - name: Show image size
+        run: docker images claude-content-pipeline:ci
+      - name: Smoke test (CLI loads, --help exits 0)
+        run: docker run --rm claude-content-pipeline:ci --help
